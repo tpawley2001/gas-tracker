@@ -1,22 +1,14 @@
 {
-  "updated": "2026-11-30 06:00:58 PST",
-  "timestamp": 1796047258,
+  "updated": "2026-12-01 06:00:57 PST",
+  "timestamp": 1796133657,
   "stations": [
-    {
-      "id": "98956",
-      "name": "Exxon",
-      "address": "924 E Francis Ave",
-      "lat": 47.71493,
-      "lng": -117.39593,
-      "price": 3.87
-    },
     {
       "id": "194686",
       "name": "Maverik",
       "address": "1019 East Francis ",
       "lat": 47.71549,
       "lng": -117.39467,
-      "price": 3.87
+      "price": 3.77
     },
     {
       "id": "38222",
@@ -35,28 +27,12 @@
       "price": 3.79
     },
     {
-      "id": "66249",
-      "name": "Mobil",
-      "address": "6616 N Nevada St",
-      "lat": 47.718120808679,
-      "lng": -117.394870519638,
-      "price": 3.87
-    },
-    {
-      "id": "145365",
-      "name": "76",
-      "address": "1703 E Francis Ave",
-      "lat": 47.71525,
-      "lng": -117.38436,
-      "price": 3.97
-    },
-    {
       "id": "203661",
       "name": "Maverik",
       "address": "6710 N Division St",
       "lat": 47.719022,
       "lng": -117.410588,
-      "price": 3.87
+      "price": 3.79
     },
     {
       "id": "79383",
@@ -65,6 +41,22 @@
       "lat": 47.711010464674,
       "lng": -117.365001440048,
       "price": 3.94
+    },
+    {
+      "id": "33576",
+      "name": "Safeway",
+      "address": "902 W Francis Ave",
+      "lat": 47.715388674519,
+      "lng": -117.424959540367,
+      "price": 3.79
+    },
+    {
+      "id": "195913",
+      "name": "Quick Stop",
+      "address": " 3021 E Wellesley Ave",
+      "lat": 47.70087925577,
+      "lng": -117.365299165249,
+      "price": 3.99
     },
     {
       "id": "63237",
@@ -81,6 +73,14 @@
       "lat": 47.683052715658,
       "lng": -117.397181731507,
       "price": 3.88
+    },
+    {
+      "id": "210180",
+      "name": "Maverik",
+      "address": "6410 N Freya St",
+      "lat": 47.715899,
+      "lng": -117.357417,
+      "price": 3.82
     },
     {
       "id": "95818",
@@ -112,7 +112,7 @@
       "address": "12309 E Mansfield Ave",
       "lat": 47.677414,
       "lng": -117.23951,
-      "price": 3.99
+      "price": 3.94
     },
     {
       "id": "96164",
@@ -160,7 +160,7 @@
       "address": "717 North Evergreen Road",
       "lat": 47.663619,
       "lng": -117.218095,
-      "price": 3.94
+      "price": 3.89
     },
     {
       "id": "79191",
@@ -195,12 +195,20 @@
       "price": 4.29
     },
     {
-      "id": "63243",
-      "name": "Mobil",
-      "address": "14704 E Sprague  Ave",
-      "lat": 47.656763,
-      "lng": -117.206933,
-      "price": 3.94
+      "id": "148024",
+      "name": "Exxon",
+      "address": "10620 E 16th Ave",
+      "lat": 47.6423,
+      "lng": -117.2618,
+      "price": 4.09
+    },
+    {
+      "id": "106607",
+      "name": "Cenex",
+      "address": "22304 E Appleway Ave",
+      "lat": 47.671191,
+      "lng": -117.105118,
+      "price": 4.29
     },
     {
       "id": "75994",
@@ -248,7 +256,7 @@
       "address": "15609 E Sprague Ave",
       "lat": 47.657565,
       "lng": -117.194063,
-      "price": 3.99
+      "price": 3.89
     },
     {
       "id": "108791",
@@ -256,7 +264,7 @@
       "address": "15504 E 4th Ave",
       "lat": 47.653007,
       "lng": -117.19633,
-      "price": 3.99
+      "price": 3.94
     },
     {
       "id": "126248",
@@ -296,7 +304,7 @@
       "address": "5992 W Point Parkway",
       "lat": 47.702447,
       "lng": -117.028733,
-      "price": 3.15
+      "price": 3.05
     },
     {
       "id": "108254",
@@ -307,20 +315,20 @@
       "price": 3.05
     },
     {
-      "id": "26894",
-      "name": "Exxon",
-      "address": "4000 W Riverbend Ave",
-      "lat": 47.707704004728,
-      "lng": -117.002356052399,
-      "price": 3.25
-    },
-    {
       "id": "140817",
       "name": "Love's Travel Stop",
       "address": "4208 W Expo Pkwy",
       "lat": 47.71080111,
       "lng": -117.0042658,
-      "price": 3.15
+      "price": 3.05
+    },
+    {
+      "id": "31594",
+      "name": "Exxon",
+      "address": "4100 W Expo Pkwy",
+      "lat": 47.712389297562,
+      "lng": -117.002398967743,
+      "price": 3.25
     },
     {
       "id": "9102",
@@ -328,7 +336,7 @@
       "address": "3636 W 5th Ave",
       "lat": 47.711364200151,
       "lng": -116.996970176697,
-      "price": 3.15
+      "price": 3.05
     },
     {
       "id": "214490",
@@ -339,27 +347,11 @@
       "price": 3.15
     },
     {
-      "id": "124106",
-      "name": "Cenex",
-      "address": "606 W Mullan Ave",
-      "lat": 47.7160964,
-      "lng": -116.9562452,
-      "price": 3.09
-    },
-    {
       "id": "108256",
       "name": "Handy Mart",
       "address": "312 N Spokane St",
       "lat": 47.710360740197,
       "lng": -116.947821378708,
-      "price": 3.19
-    },
-    {
-      "id": "11555",
-      "name": "Exxon",
-      "address": "701 N Spokane St",
-      "lat": 47.714158,
-      "lng": -116.94818,
       "price": 3.19
     },
     {
