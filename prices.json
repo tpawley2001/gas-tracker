@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02 06:00:47 PST",
-  "timestamp": 1796220047,
+  "updated": "2026-12-03 06:00:17 PST",
+  "timestamp": 1796306417,
   "stations": [
     {
       "id": "194686",
@@ -8,7 +8,15 @@
       "address": "1019 East Francis ",
       "lat": 47.71549,
       "lng": -117.39467,
-      "price": 3.75
+      "price": 3.67
+    },
+    {
+      "id": "38222",
+      "name": "AmeriPride",
+      "address": "1001 E Wellesley Ave",
+      "lat": 47.70085,
+      "lng": -117.39463,
+      "price": 3.69
     },
     {
       "id": "203661",
@@ -19,20 +27,12 @@
       "price": 3.75
     },
     {
-      "id": "79383",
-      "name": "Conoco",
-      "address": "5803 N Market St",
-      "lat": 47.711010464674,
-      "lng": -117.365001440048,
-      "price": 3.94
-    },
-    {
       "id": "33576",
       "name": "Safeway",
       "address": "902 W Francis Ave",
       "lat": 47.715388674519,
       "lng": -117.424959540367,
-      "price": 3.79
+      "price": 3.77
     },
     {
       "id": "195913",
@@ -48,7 +48,7 @@
       "address": "3430 N Crestline St",
       "lat": 47.688892,
       "lng": -117.378746,
-      "price": 3.72
+      "price": 3.69
     },
     {
       "id": "18325",
@@ -64,7 +64,7 @@
       "address": "2667 N Hamilton St",
       "lat": 47.683052715658,
       "lng": -117.397181731507,
-      "price": 3.77
+      "price": 3.67
     },
     {
       "id": "210180",
@@ -112,7 +112,7 @@
       "address": "411 N Pines Rd",
       "lat": 47.660868,
       "lng": -117.239985,
-      "price": 3.99
+      "price": 3.91
     },
     {
       "id": "109599",
@@ -131,6 +131,14 @@
       "price": 3.79
     },
     {
+      "id": "188811",
+      "name": "Indy Mart",
+      "address": "115 S Pines Rd   ",
+      "lat": 47.655608480889,
+      "lng": -117.239609509707,
+      "price": 3.79
+    },
+    {
       "id": "66244",
       "name": "Exxon",
       "address": "520 S Pines Rd",
@@ -144,7 +152,7 @@
       "address": "13823 E Broadway Ave",
       "lat": 47.664520297117,
       "lng": -117.218394577503,
-      "price": 3.99
+      "price": 3.89
     },
     {
       "id": "91129",
@@ -152,7 +160,7 @@
       "address": "1520 N Argonne Rd",
       "lat": 47.67071,
       "lng": -117.282615,
-      "price": 3.65
+      "price": 3.56
     },
     {
       "id": "156921",
@@ -168,7 +176,7 @@
       "address": "2303 N Argonne Rd",
       "lat": 47.677604134263,
       "lng": -117.283086776733,
-      "price": 3.74
+      "price": 3.65
     },
     {
       "id": "19224",
@@ -184,7 +192,15 @@
       "address": "9009 E Montgomery Avenue",
       "lat": 47.678738,
       "lng": -117.284017,
-      "price": 3.65
+      "price": 3.56
+    },
+    {
+      "id": "77523",
+      "name": "Chevron",
+      "address": "3409 N Argonne Rd",
+      "lat": 47.688084731329,
+      "lng": -117.283022403717,
+      "price": 3.99
     },
     {
       "id": "148024",
@@ -192,7 +208,7 @@
       "address": "10620 E 16th Ave",
       "lat": 47.6423,
       "lng": -117.2618,
-      "price": 4.04
+      "price": 3.99
     },
     {
       "id": "12551",
@@ -216,15 +232,7 @@
       "address": "22304 E Appleway Ave",
       "lat": 47.671191,
       "lng": -117.105118,
-      "price": 4.19
-    },
-    {
-      "id": "75994",
-      "name": "Chevron",
-      "address": "1109 N Liberty Lake Rd",
-      "lat": 47.667609,
-      "lng": -117.105345,
-      "price": 4.19
+      "price": 4.09
     },
     {
       "id": "214429",
@@ -232,7 +240,7 @@
       "address": "18723 E Cataldo Ave",
       "lat": 47.667664439719,
       "lng": -117.152914837435,
-      "price": 4.01
+      "price": 3.97
     },
     {
       "id": "73457",
@@ -240,6 +248,14 @@
       "address": "1201 N Barker Rd",
       "lat": 47.66831,
       "lng": -117.1541,
+      "price": 3.93
+    },
+    {
+      "id": "19226",
+      "name": "Mobil",
+      "address": "18616 E Appleway Ave",
+      "lat": 47.660607,
+      "lng": -117.153911,
       "price": 3.99
     },
     {
@@ -259,28 +275,12 @@
       "price": 3.79
     },
     {
-      "id": "35657",
-      "name": "Fred Meyer",
-      "address": "15609 E Sprague Ave",
-      "lat": 47.657565,
-      "lng": -117.194063,
-      "price": 3.89
-    },
-    {
-      "id": "108791",
-      "name": "Nom No",
-      "address": "15504 E 4th Ave",
-      "lat": 47.653007,
-      "lng": -117.19633,
-      "price": 3.94
-    },
-    {
       "id": "126248",
       "name": "A-1 Smoke Shop",
       "address": "7200 W Seltice Way",
       "lat": 47.701884703366,
       "lng": -117.040207386016,
-      "price": 2.95
+      "price": 2.86
     },
     {
       "id": "66156",
@@ -296,7 +296,7 @@
       "address": "7035 W Seltice Way",
       "lat": 47.70355571325,
       "lng": -117.040246735582,
-      "price": 2.95
+      "price": 2.86
     },
     {
       "id": "210449",
@@ -304,7 +304,7 @@
       "address": "70 N Beck Rd",
       "lat": 47.7031601,
       "lng": -117.022315,
-      "price": 3.05
+      "price": 2.95
     },
     {
       "id": "198986",
@@ -312,6 +312,14 @@
       "address": "5992 W Point Parkway",
       "lat": 47.702447,
       "lng": -117.028733,
+      "price": 2.95
+    },
+    {
+      "id": "26894",
+      "name": "Exxon",
+      "address": "4000 W Riverbend Ave",
+      "lat": 47.707704004728,
+      "lng": -117.002356052399,
       "price": 3.05
     },
     {
@@ -320,7 +328,7 @@
       "address": "4208 W Expo Pkwy",
       "lat": 47.71080111,
       "lng": -117.0042658,
-      "price": 3.05
+      "price": 2.95
     },
     {
       "id": "31594",
@@ -328,7 +336,7 @@
       "address": "4100 W Expo Pkwy",
       "lat": 47.712389297562,
       "lng": -117.002398967743,
-      "price": 3.25
+      "price": 3.01
     },
     {
       "id": "9102",
@@ -336,7 +344,7 @@
       "address": "3636 W 5th Ave",
       "lat": 47.711364200151,
       "lng": -116.996970176697,
-      "price": 3.05
+      "price": 2.95
     },
     {
       "id": "214490",
@@ -344,7 +352,7 @@
       "address": "768 N Pleasant View Rd",
       "lat": 47.71600557013,
       "lng": -117.000863735582,
-      "price": 3.15
+      "price": 3.05
     },
     {
       "id": "108256",
@@ -352,7 +360,7 @@
       "address": "312 N Spokane St",
       "lat": 47.710360740197,
       "lng": -116.947821378708,
-      "price": 3.19
+      "price": 2.92
     },
     {
       "id": "11555",
