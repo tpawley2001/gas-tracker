@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 06:00:38 PST",
-  "timestamp": 1797084038,
+  "updated": "2026-12-13 06:00:38 PST",
+  "timestamp": 1797170438,
   "stations": [
     {
       "id": "194686",
@@ -19,12 +19,12 @@
       "price": 3.39
     },
     {
-      "id": "69122",
-      "name": "NomNom",
-      "address": "4615 N Division St",
-      "lat": 47.700363587774,
-      "lng": -117.411559224129,
-      "price": 3.49
+      "id": "66249",
+      "name": "Mobil",
+      "address": "6616 N Nevada St",
+      "lat": 47.718120808679,
+      "lng": -117.394870519638,
+      "price": 3.29
     },
     {
       "id": "203661",
@@ -67,14 +67,6 @@
       "price": 3.49
     },
     {
-      "id": "18325",
-      "name": "Cenex",
-      "address": "1023 W Wellesley Ave",
-      "lat": 47.700404504475,
-      "lng": -117.426810264587,
-      "price": 3.67
-    },
-    {
       "id": "212851",
       "name": "Circle K",
       "address": "2667 N Hamilton St",
@@ -96,7 +88,7 @@
       "address": "1421 N Pines Rd",
       "lat": 47.67048,
       "lng": -117.2401,
-      "price": 3.59
+      "price": 3.54
     },
     {
       "id": "66238",
@@ -128,15 +120,7 @@
       "address": "411 N Pines Rd",
       "lat": 47.660868,
       "lng": -117.239985,
-      "price": 3.6
-    },
-    {
-      "id": "11509",
-      "name": "Cenex",
-      "address": "10708 E Sprague Ave",
-      "lat": 47.656749,
-      "lng": -117.260861,
-      "price": 3.59
+      "price": 3.61
     },
     {
       "id": "188811",
@@ -153,6 +137,14 @@
       "lat": 47.651783705725,
       "lng": -117.240251898766,
       "price": 3.69
+    },
+    {
+      "id": "66252",
+      "name": "Exxon",
+      "address": "13823 E Broadway Ave",
+      "lat": 47.664520297117,
+      "lng": -117.218394577503,
+      "price": 3.34
     },
     {
       "id": "91129",
@@ -211,6 +203,14 @@
       "price": 3.89
     },
     {
+      "id": "12551",
+      "name": "Cenex",
+      "address": "8215 E Trent Ave",
+      "lat": 47.679026,
+      "lng": -117.293936,
+      "price": 3.44
+    },
+    {
       "id": "63243",
       "name": "Mobil",
       "address": "14704 E Sprague  Ave",
@@ -219,20 +219,12 @@
       "price": 3.54
     },
     {
-      "id": "106607",
-      "name": "Cenex",
-      "address": "22304 E Appleway Ave",
-      "lat": 47.671191,
-      "lng": -117.105118,
-      "price": 3.89
-    },
-    {
       "id": "75994",
       "name": "Chevron",
       "address": "1109 N Liberty Lake Rd",
       "lat": 47.667609,
       "lng": -117.105345,
-      "price": 3.99
+      "price": 3.79
     },
     {
       "id": "214429",
@@ -248,7 +240,7 @@
       "address": "1201 N Barker Rd",
       "lat": 47.66831,
       "lng": -117.1541,
-      "price": 3.71
+      "price": 3.65
     },
     {
       "id": "19226",
@@ -256,7 +248,15 @@
       "address": "18616 E Appleway Ave",
       "lat": 47.660607,
       "lng": -117.153911,
-      "price": 3.74
+      "price": 3.69
+    },
+    {
+      "id": "98600",
+      "name": "Chevron",
+      "address": "1010 N Sullivan Rd",
+      "lat": 47.666418,
+      "lng": -117.196134,
+      "price": 3.69
     },
     {
       "id": "195980",
@@ -272,7 +272,7 @@
       "address": "15609 E Sprague Ave",
       "lat": 47.657565,
       "lng": -117.194063,
-      "price": 3.49
+      "price": 3.44
     },
     {
       "id": "73455",
@@ -280,7 +280,7 @@
       "address": "3620 N Sullivan Rd",
       "lat": 47.68994,
       "lng": -117.19641,
-      "price": 3.23
+      "price": 3.33
     },
     {
       "id": "108791",
@@ -288,7 +288,7 @@
       "address": "15504 E 4th Ave",
       "lat": 47.653007,
       "lng": -117.19633,
-      "price": 3.66
+      "price": 3.55
     },
     {
       "id": "126248",
@@ -296,7 +296,7 @@
       "address": "7200 W Seltice Way",
       "lat": 47.701884703366,
       "lng": -117.040207386016,
-      "price": 2.21
+      "price": 2.15
     },
     {
       "id": "66156",
@@ -320,7 +320,7 @@
       "address": "70 N Beck Rd",
       "lat": 47.7031601,
       "lng": -117.022315,
-      "price": 2.3
+      "price": 2.44
     },
     {
       "id": "198986",
@@ -329,6 +329,14 @@
       "lat": 47.702447,
       "lng": -117.028733,
       "price": 2.3
+    },
+    {
+      "id": "108254",
+      "name": "Liberty",
+      "address": "6902 W Seltice Way",
+      "lat": 47.703826949374,
+      "lng": -117.038147449493,
+      "price": 2.21
     },
     {
       "id": "26894",
@@ -360,7 +368,7 @@
       "address": "3636 W 5th Ave",
       "lat": 47.711364200151,
       "lng": -116.996970176697,
-      "price": 2.41
+      "price": 2.32
     },
     {
       "id": "214490",
@@ -369,14 +377,6 @@
       "lat": 47.71600557013,
       "lng": -117.000863735582,
       "price": 2.32
-    },
-    {
-      "id": "124106",
-      "name": "Cenex",
-      "address": "606 W Mullan Ave",
-      "lat": 47.7160964,
-      "lng": -116.9562452,
-      "price": 2.49
     },
     {
       "id": "108256",
