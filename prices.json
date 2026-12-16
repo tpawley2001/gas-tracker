@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15 06:00:37 PST",
-  "timestamp": 1797343237,
+  "updated": "2026-12-16 06:00:38 PST",
+  "timestamp": 1797429638,
   "stations": [
     {
       "id": "194686",
@@ -8,7 +8,7 @@
       "address": "1019 East Francis ",
       "lat": 47.71549,
       "lng": -117.39467,
-      "price": 3.24
+      "price": 3.19
     },
     {
       "id": "38222",
@@ -19,12 +19,20 @@
       "price": 3.39
     },
     {
+      "id": "19227",
+      "name": "Conoco",
+      "address": "925 E Wellesley Ave",
+      "lat": 47.70076553247,
+      "lng": -117.39565372467,
+      "price": 3.39
+    },
+    {
       "id": "203661",
       "name": "Maverik",
       "address": "6710 N Division St",
       "lat": 47.719022,
       "lng": -117.410588,
-      "price": 3.24
+      "price": 3.19
     },
     {
       "id": "134179",
@@ -33,6 +41,14 @@
       "lat": 47.715366363525,
       "lng": -117.421600341797,
       "price": 3.29
+    },
+    {
+      "id": "33576",
+      "name": "Safeway",
+      "address": "902 W Francis Ave",
+      "lat": 47.715388674519,
+      "lng": -117.424959540367,
+      "price": 3.25
     },
     {
       "id": "195913",
@@ -80,7 +96,7 @@
       "address": "6410 N Freya St",
       "lat": 47.715899,
       "lng": -117.357417,
-      "price": 3.24
+      "price": 3.19
     },
     {
       "id": "95818",
@@ -88,7 +104,7 @@
       "address": "1421 N Pines Rd",
       "lat": 47.67048,
       "lng": -117.2401,
-      "price": 3.54
+      "price": 3.59
     },
     {
       "id": "66238",
@@ -120,7 +136,7 @@
       "address": "411 N Pines Rd",
       "lat": 47.660868,
       "lng": -117.239985,
-      "price": 3.5
+      "price": 3.49
     },
     {
       "id": "11509",
@@ -128,7 +144,7 @@
       "address": "10708 E Sprague Ave",
       "lat": 47.656749,
       "lng": -117.260861,
-      "price": 3.59
+      "price": 3.53
     },
     {
       "id": "188811",
@@ -160,7 +176,7 @@
       "address": "1520 N Argonne Rd",
       "lat": 47.67071,
       "lng": -117.282615,
-      "price": 3.28
+      "price": 3.27
     },
     {
       "id": "156921",
@@ -168,7 +184,7 @@
       "address": "717 North Evergreen Road",
       "lat": 47.663619,
       "lng": -117.218095,
-      "price": 3.44
+      "price": 3.39
     },
     {
       "id": "79191",
@@ -219,6 +235,22 @@
       "price": 3.39
     },
     {
+      "id": "63243",
+      "name": "Mobil",
+      "address": "14704 E Sprague  Ave",
+      "lat": 47.656763,
+      "lng": -117.206933,
+      "price": 3.39
+    },
+    {
+      "id": "63229",
+      "name": "76",
+      "address": "21804 E Mission Ave",
+      "lat": 47.674133,
+      "lng": -117.11172,
+      "price": 3.99
+    },
+    {
       "id": "106607",
       "name": "Cenex",
       "address": "22304 E Appleway Ave",
@@ -259,12 +291,28 @@
       "price": 3.59
     },
     {
+      "id": "98600",
+      "name": "Chevron",
+      "address": "1010 N Sullivan Rd",
+      "lat": 47.666418,
+      "lng": -117.196134,
+      "price": 3.59
+    },
+    {
       "id": "195980",
       "name": "Maverik",
       "address": "2707 North Sullivan Road",
       "lat": 47.682049,
       "lng": -117.196787,
       "price": 3.49
+    },
+    {
+      "id": "66251",
+      "name": "76",
+      "address": "1007 N Sullivan Rd",
+      "lat": 47.666438,
+      "lng": -117.197024,
+      "price": 3.59
     },
     {
       "id": "73455",
@@ -320,7 +368,7 @@
       "address": "5992 W Point Parkway",
       "lat": 47.702447,
       "lng": -117.028733,
-      "price": 2.79
+      "price": 2.7
     },
     {
       "id": "108254",
@@ -328,7 +376,7 @@
       "address": "6902 W Seltice Way",
       "lat": 47.703826949374,
       "lng": -117.038147449493,
-      "price": 2.21
+      "price": 2.7
     },
     {
       "id": "26894",
@@ -347,12 +395,20 @@
       "price": 2.79
     },
     {
+      "id": "31594",
+      "name": "Exxon",
+      "address": "4100 W Expo Pkwy",
+      "lat": 47.712389297562,
+      "lng": -117.002398967743,
+      "price": 2.85
+    },
+    {
       "id": "9102",
       "name": "Flying J",
       "address": "3636 W 5th Ave",
       "lat": 47.711364200151,
       "lng": -116.996970176697,
-      "price": 2.79
+      "price": 2.65
     },
     {
       "id": "214490",
