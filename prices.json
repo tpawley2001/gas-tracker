@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 06:00:39 PST",
-  "timestamp": 1797602439,
+  "updated": "2026-12-19 06:00:39 PST",
+  "timestamp": 1797688839,
   "stations": [
     {
       "id": "194686",
@@ -16,15 +16,7 @@
       "address": "1001 E Wellesley Ave",
       "lat": 47.70085,
       "lng": -117.39463,
-      "price": 3.49
-    },
-    {
-      "id": "69122",
-      "name": "NomNom",
-      "address": "4615 N Division St",
-      "lat": 47.700363587774,
-      "lng": -117.411559224129,
-      "price": 3.49
+      "price": 3.39
     },
     {
       "id": "203661",
@@ -32,6 +24,14 @@
       "address": "6710 N Division St",
       "lat": 47.719022,
       "lng": -117.410588,
+      "price": 3.19
+    },
+    {
+      "id": "134179",
+      "name": "76",
+      "address": "618 W Francis Ave",
+      "lat": 47.715366363525,
+      "lng": -117.421600341797,
       "price": 3.19
     },
     {
@@ -51,6 +51,14 @@
       "price": 3.19
     },
     {
+      "id": "195913",
+      "name": "Quick Stop",
+      "address": " 3021 E Wellesley Ave",
+      "lat": 47.70087925577,
+      "lng": -117.365299165249,
+      "price": 3.49
+    },
+    {
       "id": "63237",
       "name": "76",
       "address": "3430 N Crestline St",
@@ -64,7 +72,7 @@
       "address": "1023 W Wellesley Ave",
       "lat": 47.700404504475,
       "lng": -117.426810264587,
-      "price": 3.44
+      "price": 3.39
     },
     {
       "id": "10738",
@@ -72,7 +80,7 @@
       "address": "7902 N Division St",
       "lat": 47.729672146348,
       "lng": -117.410953044891,
-      "price": 3.39
+      "price": 3.29
     },
     {
       "id": "212851",
@@ -240,15 +248,7 @@
       "address": "21804 E Mission Ave",
       "lat": 47.674133,
       "lng": -117.11172,
-      "price": 3.79
-    },
-    {
-      "id": "106607",
-      "name": "Cenex",
-      "address": "22304 E Appleway Ave",
-      "lat": 47.671191,
-      "lng": -117.105118,
-      "price": 3.79
+      "price": 3.99
     },
     {
       "id": "75994",
@@ -264,15 +264,7 @@
       "address": "18723 E Cataldo Ave",
       "lat": 47.667664439719,
       "lng": -117.152914837435,
-      "price": 3.55
-    },
-    {
-      "id": "73457",
-      "name": "Conoco",
-      "address": "1201 N Barker Rd",
-      "lat": 47.66831,
-      "lng": -117.1541,
-      "price": 3.53
+      "price": 3.57
     },
     {
       "id": "19226",
@@ -280,6 +272,14 @@
       "address": "18616 E Appleway Ave",
       "lat": 47.660607,
       "lng": -117.153911,
+      "price": 3.59
+    },
+    {
+      "id": "98600",
+      "name": "Chevron",
+      "address": "1010 N Sullivan Rd",
+      "lat": 47.666418,
+      "lng": -117.196134,
       "price": 3.59
     },
     {
@@ -307,12 +307,12 @@
       "price": 3.21
     },
     {
-      "id": "126248",
-      "name": "A-1 Smoke Shop",
-      "address": "7200 W Seltice Way",
-      "lat": 47.701884703366,
-      "lng": -117.040207386016,
-      "price": 2.61
+      "id": "108791",
+      "name": "Nom No",
+      "address": "15504 E 4th Ave",
+      "lat": 47.653007,
+      "lng": -117.19633,
+      "price": 3.49
     },
     {
       "id": "66156",
@@ -352,7 +352,7 @@
       "address": "6902 W Seltice Way",
       "lat": 47.703826949374,
       "lng": -117.038147449493,
-      "price": 2.55
+      "price": 2.61
     },
     {
       "id": "26894",
@@ -387,12 +387,12 @@
       "price": 2.63
     },
     {
-      "id": "124106",
-      "name": "Cenex",
-      "address": "606 W Mullan Ave",
-      "lat": 47.7160964,
-      "lng": -116.9562452,
-      "price": 2.69
+      "id": "108256",
+      "name": "Handy Mart",
+      "address": "312 N Spokane St",
+      "lat": 47.710360740197,
+      "lng": -116.947821378708,
+      "price": 2.66
     },
     {
       "id": "11555",
@@ -400,7 +400,7 @@
       "address": "701 N Spokane St",
       "lat": 47.714158,
       "lng": -116.94818,
-      "price": 2.99
+      "price": 2.66
     },
     {
       "id": "110392",
@@ -409,14 +409,6 @@
       "lat": 47.745686772663,
       "lng": -117.019779682159,
       "price": 2.79
-    },
-    {
-      "id": "47945",
-      "name": "76",
-      "address": "211 E Seltice Way",
-      "lat": 47.7154933428,
-      "lng": -116.946179866791,
-      "price": 2.99
     }
   ]
 }
