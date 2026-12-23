@@ -1,22 +1,14 @@
 {
-  "updated": "2026-12-22 06:00:38 PST",
-  "timestamp": 1797948038,
+  "updated": "2026-12-23 06:00:20 PST",
+  "timestamp": 1798034420,
   "stations": [
-    {
-      "id": "98956",
-      "name": "Exxon",
-      "address": "924 E Francis Ave",
-      "lat": 47.71493,
-      "lng": -117.39593,
-      "price": 3.89
-    },
     {
       "id": "194686",
       "name": "Maverik",
       "address": "1019 East Francis ",
       "lat": 47.71549,
       "lng": -117.39467,
-      "price": 3.19
+      "price": 3.49
     },
     {
       "id": "38222",
@@ -35,12 +27,12 @@
       "price": 3.89
     },
     {
-      "id": "145365",
-      "name": "76",
-      "address": "1703 E Francis Ave",
-      "lat": 47.71525,
-      "lng": -117.38436,
-      "price": 3.89
+      "id": "66249",
+      "name": "Mobil",
+      "address": "6616 N Nevada St",
+      "lat": 47.718120808679,
+      "lng": -117.394870519638,
+      "price": 3.19
     },
     {
       "id": "203661",
@@ -48,22 +40,6 @@
       "address": "6710 N Division St",
       "lat": 47.719022,
       "lng": -117.410588,
-      "price": 3.19
-    },
-    {
-      "id": "79383",
-      "name": "Conoco",
-      "address": "5803 N Market St",
-      "lat": 47.711010464674,
-      "lng": -117.365001440048,
-      "price": 3.34
-    },
-    {
-      "id": "88056",
-      "name": "Conoco",
-      "address": "3219 N Nevada St",
-      "lat": 47.68830501074,
-      "lng": -117.395380139351,
       "price": 3.49
     },
     {
@@ -75,6 +51,14 @@
       "price": 3.19
     },
     {
+      "id": "195913",
+      "name": "Quick Stop",
+      "address": " 3021 E Wellesley Ave",
+      "lat": 47.70087925577,
+      "lng": -117.365299165249,
+      "price": 3.89
+    },
+    {
       "id": "63237",
       "name": "76",
       "address": "3430 N Crestline St",
@@ -83,20 +67,20 @@
       "price": 3.89
     },
     {
+      "id": "10738",
+      "name": "NomNom",
+      "address": "7902 N Division St",
+      "lat": 47.729672146348,
+      "lng": -117.410953044891,
+      "price": 3.29
+    },
+    {
       "id": "212851",
       "name": "Circle K",
       "address": "2667 N Hamilton St",
       "lat": 47.683052715658,
       "lng": -117.397181731507,
-      "price": 3.39
-    },
-    {
-      "id": "210180",
-      "name": "Maverik",
-      "address": "6410 N Freya St",
-      "lat": 47.715899,
-      "lng": -117.357417,
-      "price": 3.19
+      "price": 3.49
     },
     {
       "id": "95818",
@@ -112,7 +96,7 @@
       "address": "1520 N Pines Rd",
       "lat": 47.67146,
       "lng": -117.23931,
-      "price": 3.39
+      "price": 3.49
     },
     {
       "id": "204322",
@@ -120,7 +104,7 @@
       "address": "2125 N Pines Rd",
       "lat": 47.67652,
       "lng": -117.240163,
-      "price": 3.39
+      "price": 3.49
     },
     {
       "id": "166821",
@@ -128,7 +112,7 @@
       "address": "12309 E Mansfield Ave",
       "lat": 47.677414,
       "lng": -117.23951,
-      "price": 3.39
+      "price": 3.49
     },
     {
       "id": "96164",
@@ -176,7 +160,7 @@
       "address": "1520 N Argonne Rd",
       "lat": 47.67071,
       "lng": -117.282615,
-      "price": 3.27
+      "price": 3.49
     },
     {
       "id": "156921",
@@ -184,7 +168,7 @@
       "address": "717 North Evergreen Road",
       "lat": 47.663619,
       "lng": -117.218095,
-      "price": 3.39
+      "price": 3.49
     },
     {
       "id": "79191",
@@ -208,7 +192,7 @@
       "address": "9009 E Montgomery Avenue",
       "lat": 47.678738,
       "lng": -117.284017,
-      "price": 3.27
+      "price": 3.49
     },
     {
       "id": "77523",
@@ -272,7 +256,15 @@
       "address": "1201 N Barker Rd",
       "lat": 47.66831,
       "lng": -117.1541,
-      "price": 3.55
+      "price": 3.57
+    },
+    {
+      "id": "19226",
+      "name": "Mobil",
+      "address": "18616 E Appleway Ave",
+      "lat": 47.660607,
+      "lng": -117.153911,
+      "price": 3.59
     },
     {
       "id": "195980",
@@ -280,22 +272,6 @@
       "address": "2707 North Sullivan Road",
       "lat": 47.682049,
       "lng": -117.196787,
-      "price": 3.39
-    },
-    {
-      "id": "35657",
-      "name": "Fred Meyer",
-      "address": "15609 E Sprague Ave",
-      "lat": 47.657565,
-      "lng": -117.194063,
-      "price": 3.39
-    },
-    {
-      "id": "108791",
-      "name": "Nom No",
-      "address": "15504 E 4th Ave",
-      "lat": 47.653007,
-      "lng": -117.19633,
       "price": 3.49
     },
     {
@@ -304,7 +280,7 @@
       "address": "7200 W Seltice Way",
       "lat": 47.701884703366,
       "lng": -117.040207386016,
-      "price": 2.61
+      "price": 2.9
     },
     {
       "id": "66156",
@@ -320,7 +296,7 @@
       "address": "7035 W Seltice Way",
       "lat": 47.70355571325,
       "lng": -117.040246735582,
-      "price": 2.61
+      "price": 2.9
     },
     {
       "id": "210449",
@@ -328,7 +304,7 @@
       "address": "70 N Beck Rd",
       "lat": 47.7031601,
       "lng": -117.022315,
-      "price": 2.89
+      "price": 2.99
     },
     {
       "id": "198986",
@@ -344,7 +320,7 @@
       "address": "6902 W Seltice Way",
       "lat": 47.703826949374,
       "lng": -117.038147449493,
-      "price": 2.61
+      "price": 2.84
     },
     {
       "id": "26894",
@@ -360,7 +336,7 @@
       "address": "4208 W Expo Pkwy",
       "lat": 47.71080111,
       "lng": -117.0042658,
-      "price": 2.85
+      "price": 2.99
     },
     {
       "id": "31594",
@@ -376,7 +352,7 @@
       "address": "3636 W 5th Ave",
       "lat": 47.711364200151,
       "lng": -116.996970176697,
-      "price": 2.58
+      "price": 2.99
     },
     {
       "id": "214490",
@@ -392,7 +368,7 @@
       "address": "606 W Mullan Ave",
       "lat": 47.7160964,
       "lng": -116.9562452,
-      "price": 2.99
+      "price": 3.01
     },
     {
       "id": "108256",
@@ -408,7 +384,7 @@
       "address": "701 N Spokane St",
       "lat": 47.714158,
       "lng": -116.94818,
-      "price": 2.66
+      "price": 2.99
     },
     {
       "id": "110392",
