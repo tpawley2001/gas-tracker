@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24 06:00:45 PST",
-  "timestamp": 1798120845,
+  "updated": "2026-12-25 06:00:45 PST",
+  "timestamp": 1798207245,
   "stations": [
     {
       "id": "194686",
@@ -17,22 +17,6 @@
       "lat": 47.70085,
       "lng": -117.39463,
       "price": 3.39
-    },
-    {
-      "id": "209744",
-      "name": "JK Gas & Grocery",
-      "address": "4617 N Nevada St",
-      "lat": 47.700532063012,
-      "lng": -117.395672,
-      "price": 3.89
-    },
-    {
-      "id": "66249",
-      "name": "Mobil",
-      "address": "6616 N Nevada St",
-      "lat": 47.718120808679,
-      "lng": -117.394870519638,
-      "price": 3.19
     },
     {
       "id": "69122",
@@ -67,14 +51,6 @@
       "price": 3.49
     },
     {
-      "id": "195913",
-      "name": "Quick Stop",
-      "address": " 3021 E Wellesley Ave",
-      "lat": 47.70087925577,
-      "lng": -117.365299165249,
-      "price": 3.89
-    },
-    {
       "id": "63237",
       "name": "76",
       "address": "3430 N Crestline St",
@@ -83,12 +59,12 @@
       "price": 3.49
     },
     {
-      "id": "10738",
-      "name": "NomNom",
-      "address": "7902 N Division St",
-      "lat": 47.729672146348,
-      "lng": -117.410953044891,
-      "price": 3.29
+      "id": "18325",
+      "name": "Cenex",
+      "address": "1023 W Wellesley Ave",
+      "lat": 47.700404504475,
+      "lng": -117.426810264587,
+      "price": 3.49
     },
     {
       "id": "212851",
@@ -131,14 +107,6 @@
       "price": 3.49
     },
     {
-      "id": "166821",
-      "name": "76",
-      "address": "12309 E Mansfield Ave",
-      "lat": 47.677414,
-      "lng": -117.23951,
-      "price": 3.49
-    },
-    {
       "id": "96164",
       "name": "Circle K",
       "address": "411 N Pines Rd",
@@ -155,6 +123,14 @@
       "price": 3.49
     },
     {
+      "id": "11509",
+      "name": "Cenex",
+      "address": "10708 E Sprague Ave",
+      "lat": 47.656749,
+      "lng": -117.260861,
+      "price": 3.34
+    },
+    {
       "id": "188811",
       "name": "Indy Mart",
       "address": "115 S Pines Rd   ",
@@ -163,11 +139,11 @@
       "price": 3.49
     },
     {
-      "id": "91129",
-      "name": "76",
-      "address": "1520 N Argonne Rd",
-      "lat": 47.67071,
-      "lng": -117.282615,
+      "id": "66244",
+      "name": "Exxon",
+      "address": "520 S Pines Rd",
+      "lat": 47.651783705725,
+      "lng": -117.240251898766,
       "price": 3.49
     },
     {
@@ -243,20 +219,12 @@
       "price": 3.74
     },
     {
-      "id": "75994",
-      "name": "Chevron",
-      "address": "1109 N Liberty Lake Rd",
-      "lat": 47.667609,
-      "lng": -117.105345,
-      "price": 3.79
-    },
-    {
       "id": "214429",
       "name": "Circle K",
       "address": "18723 E Cataldo Ave",
       "lat": 47.667664439719,
       "lng": -117.152914837435,
-      "price": 3.57
+      "price": 3.59
     },
     {
       "id": "73457",
@@ -299,6 +267,14 @@
       "price": 3.59
     },
     {
+      "id": "108791",
+      "name": "Nom No",
+      "address": "15504 E 4th Ave",
+      "lat": 47.653007,
+      "lng": -117.19633,
+      "price": 3.49
+    },
+    {
       "id": "126248",
       "name": "A-1 Smoke Shop",
       "address": "7200 W Seltice Way",
@@ -328,7 +304,7 @@
       "address": "70 N Beck Rd",
       "lat": 47.7031601,
       "lng": -117.022315,
-      "price": 2.99
+      "price": 2.9
     },
     {
       "id": "198986",
@@ -336,7 +312,7 @@
       "address": "5992 W Point Parkway",
       "lat": 47.702447,
       "lng": -117.028733,
-      "price": 2.99
+      "price": 2.9
     },
     {
       "id": "108254",
