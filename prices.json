@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26 06:00:38 PST",
-  "timestamp": 1798293638,
+  "updated": "2026-12-27 06:00:37 PST",
+  "timestamp": 1798380037,
   "stations": [
     {
       "id": "194686",
@@ -27,12 +27,36 @@
       "price": 3.44
     },
     {
+      "id": "145365",
+      "name": "76",
+      "address": "1703 E Francis Ave",
+      "lat": 47.71525,
+      "lng": -117.38436,
+      "price": 3.49
+    },
+    {
+      "id": "69122",
+      "name": "NomNom",
+      "address": "4615 N Division St",
+      "lat": 47.700363587774,
+      "lng": -117.411559224129,
+      "price": 3.59
+    },
+    {
       "id": "203661",
       "name": "Maverik",
       "address": "6710 N Division St",
       "lat": 47.719022,
       "lng": -117.410588,
       "price": 3.49
+    },
+    {
+      "id": "79383",
+      "name": "Conoco",
+      "address": "5803 N Market St",
+      "lat": 47.711010464674,
+      "lng": -117.365001440048,
+      "price": 3.64
     },
     {
       "id": "33576",
@@ -48,14 +72,6 @@
       "address": "3430 N Crestline St",
       "lat": 47.688892,
       "lng": -117.378746,
-      "price": 3.49
-    },
-    {
-      "id": "18325",
-      "name": "Cenex",
-      "address": "1023 W Wellesley Ave",
-      "lat": 47.700404504475,
-      "lng": -117.426810264587,
       "price": 3.49
     },
     {
@@ -112,7 +128,7 @@
       "address": "411 N Pines Rd",
       "lat": 47.660868,
       "lng": -117.239985,
-      "price": 3.51
+      "price": 3.52
     },
     {
       "id": "11509",
@@ -120,7 +136,7 @@
       "address": "10708 E Sprague Ave",
       "lat": 47.656749,
       "lng": -117.260861,
-      "price": 3.34
+      "price": 3.49
     },
     {
       "id": "188811",
@@ -152,7 +168,7 @@
       "address": "717 North Evergreen Road",
       "lat": 47.663619,
       "lng": -117.218095,
-      "price": 3.49
+      "price": 3.39
     },
     {
       "id": "79191",
@@ -208,7 +224,7 @@
       "address": "18723 E Cataldo Ave",
       "lat": 47.667664439719,
       "lng": -117.152914837435,
-      "price": 3.59
+      "price": 3.57
     },
     {
       "id": "73457",
@@ -216,15 +232,7 @@
       "address": "1201 N Barker Rd",
       "lat": 47.66831,
       "lng": -117.1541,
-      "price": 3.57
-    },
-    {
-      "id": "19226",
-      "name": "Mobil",
-      "address": "18616 E Appleway Ave",
-      "lat": 47.660607,
-      "lng": -117.153911,
-      "price": 3.59
+      "price": 3.55
     },
     {
       "id": "98600",
@@ -256,7 +264,7 @@
       "address": "15504 E 4th Ave",
       "lat": 47.653007,
       "lng": -117.19633,
-      "price": 3.49
+      "price": 3.59
     },
     {
       "id": "126248",
@@ -264,7 +272,7 @@
       "address": "7200 W Seltice Way",
       "lat": 47.701884703366,
       "lng": -117.040207386016,
-      "price": 2.9
+      "price": 2.89
     },
     {
       "id": "66156",
@@ -299,12 +307,28 @@
       "price": 2.9
     },
     {
+      "id": "26894",
+      "name": "Exxon",
+      "address": "4000 W Riverbend Ave",
+      "lat": 47.707704004728,
+      "lng": -117.002356052399,
+      "price": 3.05
+    },
+    {
       "id": "140817",
       "name": "Love's Travel Stop",
       "address": "4208 W Expo Pkwy",
       "lat": 47.71080111,
       "lng": -117.0042658,
       "price": 2.99
+    },
+    {
+      "id": "31594",
+      "name": "Exxon",
+      "address": "4100 W Expo Pkwy",
+      "lat": 47.712389297562,
+      "lng": -117.002398967743,
+      "price": 3.07
     },
     {
       "id": "9102",
@@ -328,7 +352,7 @@
       "address": "701 N Spokane St",
       "lat": 47.714158,
       "lng": -116.94818,
-      "price": 2.99
+      "price": 2.87
     },
     {
       "id": "110392",
