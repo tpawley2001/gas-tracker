@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28 06:00:38 PST",
-  "timestamp": 1798466438,
+  "updated": "2026-12-29 06:00:38 PST",
+  "timestamp": 1798552838,
   "stations": [
     {
       "id": "194686",
@@ -8,7 +8,7 @@
       "address": "1019 East Francis ",
       "lat": 47.71549,
       "lng": -117.39467,
-      "price": 3.49
+      "price": 3.39
     },
     {
       "id": "38222",
@@ -19,6 +19,14 @@
       "price": 3.49
     },
     {
+      "id": "19227",
+      "name": "Conoco",
+      "address": "925 E Wellesley Ave",
+      "lat": 47.70076553247,
+      "lng": -117.39565372467,
+      "price": 3.39
+    },
+    {
       "id": "209744",
       "name": "JK Gas & Grocery",
       "address": "4617 N Nevada St",
@@ -27,44 +35,36 @@
       "price": 3.39
     },
     {
-      "id": "66249",
-      "name": "Mobil",
-      "address": "6616 N Nevada St",
-      "lat": 47.718120808679,
-      "lng": -117.394870519638,
-      "price": 3.44
-    },
-    {
-      "id": "145365",
-      "name": "76",
-      "address": "1703 E Francis Ave",
-      "lat": 47.71525,
-      "lng": -117.38436,
-      "price": 3.49
-    },
-    {
-      "id": "69122",
-      "name": "NomNom",
-      "address": "4615 N Division St",
-      "lat": 47.700363587774,
-      "lng": -117.411559224129,
-      "price": 3.59
-    },
-    {
       "id": "203661",
       "name": "Maverik",
       "address": "6710 N Division St",
       "lat": 47.719022,
       "lng": -117.410588,
+      "price": 3.44
+    },
+    {
+      "id": "134179",
+      "name": "76",
+      "address": "618 W Francis Ave",
+      "lat": 47.715366363525,
+      "lng": -117.421600341797,
+      "price": 3.44
+    },
+    {
+      "id": "88056",
+      "name": "Conoco",
+      "address": "3219 N Nevada St",
+      "lat": 47.68830501074,
+      "lng": -117.395380139351,
       "price": 3.49
     },
     {
-      "id": "79383",
-      "name": "Conoco",
-      "address": "5803 N Market St",
-      "lat": 47.711010464674,
-      "lng": -117.365001440048,
-      "price": 3.64
+      "id": "33576",
+      "name": "Safeway",
+      "address": "902 W Francis Ave",
+      "lat": 47.715388674519,
+      "lng": -117.424959540367,
+      "price": 3.44
     },
     {
       "id": "63237",
@@ -72,6 +72,14 @@
       "address": "3430 N Crestline St",
       "lat": 47.688892,
       "lng": -117.378746,
+      "price": 3.49
+    },
+    {
+      "id": "18325",
+      "name": "Cenex",
+      "address": "1023 W Wellesley Ave",
+      "lat": 47.700404504475,
+      "lng": -117.426810264587,
       "price": 3.49
     },
     {
@@ -88,7 +96,7 @@
       "address": "6410 N Freya St",
       "lat": 47.715899,
       "lng": -117.357417,
-      "price": 3.49
+      "price": 3.44
     },
     {
       "id": "95818",
@@ -104,7 +112,7 @@
       "address": "1520 N Pines Rd",
       "lat": 47.67146,
       "lng": -117.23931,
-      "price": 3.49
+      "price": 3.39
     },
     {
       "id": "204322",
@@ -112,7 +120,7 @@
       "address": "2125 N Pines Rd",
       "lat": 47.67652,
       "lng": -117.240163,
-      "price": 3.49
+      "price": 3.39
     },
     {
       "id": "96164",
@@ -139,19 +147,19 @@
       "price": 3.49
     },
     {
+      "id": "188811",
+      "name": "Indy Mart",
+      "address": "115 S Pines Rd   ",
+      "lat": 47.655608480889,
+      "lng": -117.239609509707,
+      "price": 3.59
+    },
+    {
       "id": "66244",
       "name": "Exxon",
       "address": "520 S Pines Rd",
       "lat": 47.651783705725,
       "lng": -117.240251898766,
-      "price": 3.49
-    },
-    {
-      "id": "91129",
-      "name": "76",
-      "address": "1520 N Argonne Rd",
-      "lat": 47.67071,
-      "lng": -117.282615,
       "price": 3.49
     },
     {
@@ -195,12 +203,20 @@
       "price": 3.79
     },
     {
-      "id": "148024",
-      "name": "Exxon",
-      "address": "10620 E 16th Ave",
-      "lat": 47.6423,
-      "lng": -117.2618,
-      "price": 3.79
+      "id": "12551",
+      "name": "Cenex",
+      "address": "8215 E Trent Ave",
+      "lat": 47.679026,
+      "lng": -117.293936,
+      "price": 3.49
+    },
+    {
+      "id": "63243",
+      "name": "Mobil",
+      "address": "14704 E Sprague  Ave",
+      "lat": 47.656763,
+      "lng": -117.206933,
+      "price": 3.39
     },
     {
       "id": "63229",
@@ -259,20 +275,12 @@
       "price": 3.39
     },
     {
-      "id": "108791",
-      "name": "Nom No",
-      "address": "15504 E 4th Ave",
-      "lat": 47.653007,
-      "lng": -117.19633,
-      "price": 3.59
-    },
-    {
-      "id": "126248",
-      "name": "A-1 Smoke Shop",
-      "address": "7200 W Seltice Way",
-      "lat": 47.701884703366,
-      "lng": -117.040207386016,
-      "price": 2.89
+      "id": "73455",
+      "name": "Amerimart",
+      "address": "3620 N Sullivan Rd",
+      "lat": 47.68994,
+      "lng": -117.19641,
+      "price": 3.34
     },
     {
       "id": "66156",
