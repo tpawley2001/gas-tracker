@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01 06:00:15 PST",
-  "timestamp": 1798812015,
+  "updated": "2027-01-02 06:00:15 PST",
+  "timestamp": 1798898415,
   "stations": [
     {
       "id": "194686",
@@ -16,22 +16,6 @@
       "address": "1001 E Wellesley Ave",
       "lat": 47.70085,
       "lng": -117.39463,
-      "price": 3.39
-    },
-    {
-      "id": "19227",
-      "name": "Conoco",
-      "address": "925 E Wellesley Ave",
-      "lat": 47.70076553247,
-      "lng": -117.39565372467,
-      "price": 3.39
-    },
-    {
-      "id": "66249",
-      "name": "Mobil",
-      "address": "6616 N Nevada St",
-      "lat": 47.718120808679,
-      "lng": -117.394870519638,
       "price": 3.39
     },
     {
@@ -72,7 +56,7 @@
       "address": "3430 N Crestline St",
       "lat": 47.688892,
       "lng": -117.378746,
-      "price": 3.46
+      "price": 3.49
     },
     {
       "id": "18325",
@@ -131,12 +115,20 @@
       "price": 3.39
     },
     {
+      "id": "166821",
+      "name": "76",
+      "address": "12309 E Mansfield Ave",
+      "lat": 47.677414,
+      "lng": -117.23951,
+      "price": 3.39
+    },
+    {
       "id": "96164",
       "name": "Circle K",
       "address": "411 N Pines Rd",
       "lat": 47.660868,
       "lng": -117.239985,
-      "price": 3.54
+      "price": 3.47
     },
     {
       "id": "11509",
@@ -147,28 +139,20 @@
       "price": 3.49
     },
     {
-      "id": "188811",
-      "name": "Indy Mart",
-      "address": "115 S Pines Rd   ",
-      "lat": 47.655608480889,
-      "lng": -117.239609509707,
-      "price": 3.49
-    },
-    {
-      "id": "66244",
-      "name": "Exxon",
-      "address": "520 S Pines Rd",
-      "lat": 47.651783705725,
-      "lng": -117.240251898766,
-      "price": 3.49
-    },
-    {
       "id": "66252",
       "name": "Exxon",
       "address": "13823 E Broadway Ave",
       "lat": 47.664520297117,
       "lng": -117.218394577503,
       "price": 3.49
+    },
+    {
+      "id": "91129",
+      "name": "76",
+      "address": "1520 N Argonne Rd",
+      "lat": 47.67071,
+      "lng": -117.282615,
+      "price": 3.39
     },
     {
       "id": "156921",
@@ -227,14 +211,6 @@
       "price": 3.49
     },
     {
-      "id": "63243",
-      "name": "Mobil",
-      "address": "14704 E Sprague  Ave",
-      "lat": 47.656763,
-      "lng": -117.206933,
-      "price": 3.39
-    },
-    {
       "id": "63229",
       "name": "76",
       "address": "21804 E Mission Ave",
@@ -267,12 +243,28 @@
       "price": 3.57
     },
     {
+      "id": "98600",
+      "name": "Chevron",
+      "address": "1010 N Sullivan Rd",
+      "lat": 47.666418,
+      "lng": -117.196134,
+      "price": 3.59
+    },
+    {
       "id": "195980",
       "name": "Maverik",
       "address": "2707 North Sullivan Road",
       "lat": 47.682049,
       "lng": -117.196787,
       "price": 3.49
+    },
+    {
+      "id": "66251",
+      "name": "76",
+      "address": "1007 N Sullivan Rd",
+      "lat": 47.666438,
+      "lng": -117.197024,
+      "price": 3.59
     },
     {
       "id": "35657",
@@ -392,14 +384,6 @@
       "address": "312 N Spokane St",
       "lat": 47.710360740197,
       "lng": -116.947821378708,
-      "price": 2.79
-    },
-    {
-      "id": "11555",
-      "name": "Exxon",
-      "address": "701 N Spokane St",
-      "lat": 47.714158,
-      "lng": -116.94818,
       "price": 2.79
     },
     {
